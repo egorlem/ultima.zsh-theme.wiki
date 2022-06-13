@@ -1,0 +1,1 @@
+ terminal.integrated.minimumContrastRatio 1 - in linux 
