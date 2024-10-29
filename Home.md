@@ -1,1 +1,1 @@
-Welcome to the 021011.zsh-theme wiki!
+Welcome to the ultima.zsh-theme wiki!
